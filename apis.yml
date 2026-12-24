@@ -1,0 +1,32 @@
+aid: passportarchitect-com
+name: Passport Architect MCP
+description: 'Passport Architect MCP is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/passportarchitect-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.passportarchitect.com
+- type: Documentation
+  url: https://www.passportarchitect.com/ai-connector.html
+x-submission-notes: 'OWNER SUBMISSION. Passport Architect operates a free, read-only MCP for researching
+  international relocation. Compare countries, estimated living costs, healthcare, and published residency
+  and citizenship pathways. Production streamable HTTP endpoint: https://mcp.passportarchitect.com/mcp.
+  Official MCP Registry name: com.passportarchitect/passport-architect. No Passport Architect account
+  or API key required. Research and planning only, not professional advice.'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 59996; https://mcp.passportarchitect.com/mcp.
+  405  0; /llms.txt 200 text/plain 8617
