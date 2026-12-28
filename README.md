@@ -75,11 +75,11 @@ Everything profiled for Passport Architect is published on APIs.io rather than i
 ### APIs (6)
 
 - [Passport Architect MCP](https://apis.io/apis/passportarchitect-com/passport-architect-mcp/) — Free, read-only Model Context Protocol server exposing Passport Architect's country-intelligence, residency-programme and tax-indicator data for AI…
+- [Passport Architect Scores API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-scores-api/) — The Scores API from Passport Architect, for scores.
 - [Passport Architect Countries API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-countries-api/) — The Countries API from Passport Architect, for countries.
 - [Passport Architect Indicators API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-indicators-api/) — The Indicators API from Passport Architect, for indicators.
 - [Passport Architect Matrix API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-matrix-api/) — The Matrix API from Passport Architect, for matrix.
 - [Passport Architect Programmes API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-programmes-api/) — The Programmes API from Passport Architect, for programmes.
-- [Passport Architect Scores API](https://apis.io/apis/passportarchitect-com/passportarchitect-com-scores-api/) — The Scores API from Passport Architect, for scores.
 
 ### Published properties
 
@@ -150,18 +150,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 60.0** — strong · rubric 0.43.0 · scored 2026-12-24
+**Kin Score 59.4** — strong · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
+| Discoverability | 85.0 |
 | Contract quality | 60.9 |
 | Contract governance | 79.1 |
 | Operational transparency | 32.9 |
-| Developer ergonomics | 57.4 |
+| Developer ergonomics | 51.2 |
 | Access clarity | 59.1 |
 
-**Agent readiness 37.1** — agent-ready
+**Agent readiness 39.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -175,8 +175,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | documented (partial credit) |
-| Well Known Catalog | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -195,7 +195,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Cli | na |
 | Oss License Coverage | na |
 | Usage API | na |
-| MCP Registry Listing | na |
+| MCP Registry Listing | hosted |
 | Model Metadata | na |
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
